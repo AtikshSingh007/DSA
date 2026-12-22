@@ -13,4 +13,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/AtikshSingh007/DSA/tree/master/2104-sum-of-subarray-ranges) |
+## Hash Table
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AtikshSingh007/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## String
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AtikshSingh007/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Greedy
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AtikshSingh007/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Sorting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AtikshSingh007/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AtikshSingh007/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
