@@ -16,10 +16,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [2262-total-appeal-of-a-string](https://github.com/AtikshSingh007/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AtikshSingh007/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
 | ------- |
+| [2262-total-appeal-of-a-string](https://github.com/AtikshSingh007/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AtikshSingh007/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
@@ -33,4 +35,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AtikshSingh007/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2262-total-appeal-of-a-string](https://github.com/AtikshSingh007/DSA/tree/master/2262-total-appeal-of-a-string) |
 <!---LeetCode Topics End-->
