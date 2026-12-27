@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2262-total-appeal-of-a-string](https://github.com/AtikshSingh007/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AtikshSingh007/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/AtikshSingh007/DSA/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0319-bulb-switcher](https://github.com/AtikshSingh007/DSA/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/AtikshSingh007/DSA/tree/master/0672-bulb-switcher-ii) |
+| [3894-traffic-signal-color](https://github.com/AtikshSingh007/DSA/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
 | ------- |
@@ -60,4 +62,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/AtikshSingh007/DSA/tree/master/0672-bulb-switcher-ii) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/AtikshSingh007/DSA/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
